@@ -1,0 +1,111 @@
+.startup-container {
+  height: 100vh;
+  background: linear-gradient(135deg, #f8f5f0, #efe6d6);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  font-family: "Poppins", sans-serif;
+}
+
+.startup-card {
+  background: #ffffff;
+  padding: 40px;
+  border-radius: 20px;
+  box-shadow: 0 10px 35px rgba(0,0,0,0.1);
+  text-align: center;
+  border: 1px solid #e6d8b5;
+  width: 350px;
+}
+
+.startup-card h2 {
+  color: #c6a75e;
+  margin-bottom: 25px;
+}
+
+.startup-card button {
+  width: 100%;
+  padding: 12px;
+  margin-bottom: 12px;
+  border: none;
+  border-radius: 12px;
+  cursor: pointer;
+  font-size: 14px;
+  transition: 0.2s;
+}
+
+.startup-card button:first-of-type {
+  background: linear-gradient(135deg, #d4b46a, #c6a75e);
+  color: white;
+}
+
+.startup-card button:nth-of-type(2) {
+  background: #efe6d6;
+  color: #6b5e4a;
+}
+
+.startup-card button:hover {
+  transform: translateY(-2px);
+  opacity: 0.95;
+}
+
+.file-input {
+  margin-top: 10px;
+  font-size: 13px;
+  color: #5a5243;
+}
+
+.startup-card {
+  backdrop-filter: blur(6px);
+}
+
+
+.file-input {
+  display: none;
+}
+
+.custom-file-label {
+  display: block;
+  margin-top: 12px;
+  padding: 12px;
+  border-radius: 12px;
+  background: #efe6d6;
+  color: #6b5e4a;
+  cursor: pointer;
+  font-size: 14px;
+  transition: 0.2s;
+  border: 1px solid #e6d8b5;
+}
+
+.custom-file-label:hover {
+  background: #e4d8c3;
+  color: #c6a75e;
+}
+
+.file-name {
+  margin-top: 8px;
+  font-size: 12px;
+  color: #7a6f5a;
+}
+
+.startup-container {
+  height: 100vh;
+  width: 100%;
+  background: linear-gradient(135deg, #f8f5f0, #efe6d6);
+  display: flex;
+  flex-direction: column;  
+  justify-content: center;
+  align-items: center;
+  font-family: "Poppins", sans-serif;
+  position: relative;
+  overflow: visible;
+  gap: 20px; 
+}
+
+.chat {
+  width: 120px;
+  height: 120px;
+  pointer-events: none;
+  z-index: 5;
+  position: relative; 
+    transform: translateY(-73px);
+}

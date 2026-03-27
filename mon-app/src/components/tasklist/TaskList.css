@@ -1,0 +1,53 @@
+.tasklist-container {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  margin: 15px 0;
+}
+
+.tasklist-card {
+  background: #fdfaf6;
+  border: 1px solid #e6d8b5;
+  border-radius: 14px;
+  padding: 12px 16px;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.08);
+  transition: 0.2s;
+  cursor: pointer;
+}
+
+.tasklist-card:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 6px 18px rgba(0,0,0,0.12);
+}
+
+.tasklist-header {
+  font-weight: 500;
+  font-size: 14px;
+  color: #5a5243;
+}
+
+.tasklist-details p {
+  font-size: 13px;
+  color: #5a5243;
+  margin: 6px 0;
+}
+
+.tasklist-dossiers {
+  margin-top: 6px;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+}
+
+.tasklist-dossier {
+  padding: 4px 8px;
+  border-radius: 8px;
+  color: #5a5243;
+  font-size: 12px;
+  transition: 0.2s;
+}
+
+.tasklist-dossier:hover {
+  background: #d4b46a;
+  color: white;
+}

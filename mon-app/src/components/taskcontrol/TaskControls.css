@@ -1,0 +1,25 @@
+.task-controls-container {
+  display: flex;
+  gap: 12px;
+  margin: 15px 0;
+  justify-content: flex-start;
+}
+
+.task-controls-container button {
+  padding: 8px 14px;
+  border-radius: 12px;
+  border: none;
+  cursor: pointer;
+  background: #efe6d6;
+  color: #5a5243;
+  font-size: 14px;
+  font-weight: 500;
+  transition: 0.2s;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+}
+
+.task-controls-container button:hover {
+  background: linear-gradient(135deg, #d4b46a, #c6a75e);
+  color: white;
+  transform: translateY(-1px);
+}

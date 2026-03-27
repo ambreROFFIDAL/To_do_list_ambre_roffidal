@@ -1,0 +1,139 @@
+.modal-overlay {
+  position: fixed;
+  top: 0; left: 0;
+  width: 100%; height: 100%;
+  background: rgba(0,0,0,0.5);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  z-index: 1000;
+  font-family: "Poppins", sans-serif;
+  padding: 10px;
+  overflow-y: auto;
+}
+
+.folder-modal-card {
+  background: #fffaf5; 
+  padding: 30px;
+  border-radius: 16px;
+  width: 400px;
+  max-height: 90vh;
+  box-shadow: 0 10px 30px rgba(0,0,0,0.12);
+  border: 1px solid #e6d8b5;
+  display: flex;
+  flex-direction: column;
+  overflow-y: auto;
+}
+
+
+.folder-modal-card h3 {
+  color: #c6a75e; 
+  margin-bottom: 20px;
+  text-align: center;
+}
+
+
+.folder-modal-card label {
+  display: block;
+  margin-top: 12px;
+  font-size: 13px;
+  color: #5a5243;
+}
+
+
+.folder-modal-card input,
+.folder-modal-card select {
+  width: 100%;
+  padding: 8px 10px;
+  margin-top: 4px;
+  border-radius: 10px;
+  border: 1px solid #e6d8b5;
+  font-size: 13px;
+  color: #5a5243;
+  transition: 0.2s;
+}
+
+.folder-modal-card textarea {
+  width: 100%;
+  padding: 8px 10px;
+  margin-top: 4px;
+  border-radius: 10px;
+  border: 1px solid #e6d8b5;
+  font-size: 13px;
+  color: #5a5243;
+  transition: 0.2s;
+  min-height: 120px;  
+  max-height: 200px; 
+  resize: vertical;
+  overflow-y: auto;
+}
+
+.folder-modal-card input:focus,
+.folder-modal-card textarea:focus,
+.folder-modal-card select:focus {
+  outline: none;
+  border-color: #d4b46a;
+  box-shadow: 0 0 5px rgba(212,180,106,0.5);
+}
+
+.tache-list {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin-top: 6px;
+}
+
+.tache-list label {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  background: #efe6d6;
+  padding: 4px 10px;
+  border-radius: 10px;
+  cursor: pointer;
+  font-size: 12px;
+  transition: 0.2s;
+}
+
+.tache-list label:hover {
+  background: #d4b46a;
+  color: white;
+}
+
+.error {
+  color: red;
+  margin-top: 8px;
+  font-size: 12px;
+}
+
+.modal-actions {
+  display: flex;
+  justify-content: flex-end;
+  gap: 12px;
+  margin-top: 20px;
+}
+
+.modal-actions button {
+  padding: 8px 14px;
+  border-radius: 12px;
+  border: none;
+  cursor: pointer;
+  font-size: 14px;
+  font-weight: 500;
+  transition: 0.2s;
+}
+
+.modal-actions button:first-child {
+  background: linear-gradient(135deg, #d4b46a, #c6a75e);
+  color: white;
+}
+
+.modal-actions button:last-child {
+  background: #efe6d6;
+  color: #5a5243;
+}
+
+.modal-actions button:hover {
+  opacity: 0.9;
+  transform: translateY(-1px);
+}

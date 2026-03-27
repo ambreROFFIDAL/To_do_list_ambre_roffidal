@@ -1,0 +1,58 @@
+.task-item-card {
+  background: #fdfaf6;
+  border: 1px solid #e6d8b5;
+  border-radius: 14px;
+  padding: 12px 16px;
+  margin-bottom: 12px;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.08);
+  transition: 0.2s;
+  cursor: pointer;
+}
+
+.task-item-card:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 6px 18px rgba(0,0,0,0.12);
+}
+
+.task-item-header {
+  display: flex;
+  justify-content: space-between;
+  font-weight: 500;
+  color: #5a5243;
+}
+
+.task-title {
+  font-size: 14px;
+}
+
+.task-status {
+  font-size: 13px;
+  font-weight: 600;
+}
+
+.task-dossiers {
+  margin-top: 6px;
+  display: flex;
+  gap: 6px;
+  flex-wrap: wrap;
+}
+
+.task-dossier {
+  background: #efe6d6;
+  color: #6b5e4a;
+  padding: 4px 8px;
+  border-radius: 8px;
+  font-size: 12px;
+  transition: 0.2s;
+}
+
+.task-dossier:hover {
+  background: #d4b46a;
+  color: white;
+}
+
+.task-details p {
+  margin: 8px 0;
+  font-size: 13px;
+  color: #5a5243;
+}
